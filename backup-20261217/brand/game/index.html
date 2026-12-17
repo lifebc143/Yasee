@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:,">
+<title>Yasée 香氛闖關｜三關帶一瓶回家</title>
+<meta name="description" content="Yasée 香氛闖關示範：回答三個小問題，解鎖彩蛋與折扣碼，選出想帶回家的香氛。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Serif+TC:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#f7f3ea;--paper:#fdfbf6;--ink:#23281c;--olive:#4a5636;--olive-deep:#2e3621;--sage:#a8b394;--gold:#b08d4f;--gold-soft:#d8c49a;--line:#ddd3bd;--muted:#6f7263;--rose:#c98a7d;--serif:"Cormorant Garamond","Noto Serif TC",serif;--tc:"Noto Serif TC",serif;--sans:"Noto Sans TC",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 15% 0,#fff8e8 0,transparent 34%),radial-gradient(circle at 90% 12%,#e6ecd8 0,transparent 30%),var(--ivory);color:var(--ink);font-family:var(--sans);overflow-x:hidden}
+a{color:inherit}.bubbles{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}.bubble{position:absolute;bottom:-90px;border:1px solid rgba(176,141,79,.35);background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.95),rgba(255,255,255,.12) 58%);border-radius:50%;animation:rise linear infinite;opacity:.65}
+@keyframes rise{to{transform:translateY(-115vh) translateX(34px) rotate(18deg)}}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-9px) rotate(1deg)}}
+@keyframes pop{0%{transform:scale(.92);opacity:0}70%{transform:scale(1.025)}100%{transform:scale(1);opacity:1}}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+@keyframes shine{to{background-position:200% center}}
+header{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;max-width:1120px;margin:auto;padding:22px 22px 8px}.logo{font-family:var(--serif);font-size:34px;font-weight:600;letter-spacing:.04em;text-decoration:none}.demo{font-size:12px;letter-spacing:.18em;color:var(--olive);border:1px solid var(--gold-soft);border-radius:999px;padding:7px 12px;background:rgba(253,251,246,.75)}
+main{position:relative;z-index:1;max-width:1120px;margin:auto;padding:18px 18px 64px}.hero{text-align:center;padding:24px 8px 18px}.eyebrow{letter-spacing:.28em;font-size:12px;color:var(--gold);font-weight:700}.hero h1{font-family:var(--tc);font-size:clamp(38px,8vw,72px);line-height:1.12;margin:14px 0 12px}.hero h1 em{font-family:var(--serif);font-weight:600;color:var(--olive)}.hero p{color:var(--muted);font-size:clamp(16px,2.6vw,20px);line-height:1.8;margin:0 auto;max-width:720px}
+.progress{display:flex;justify-content:center;align-items:center;gap:10px;margin:28px auto 18px}.step{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:14px}.dot{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);background:var(--paper);font-family:var(--serif);font-size:19px;transition:.3s}.step.active{color:var(--olive-deep);font-weight:700}.step.active .dot{background:var(--olive);color:#fff;border-color:var(--olive);transform:scale(1.12);box-shadow:0 8px 24px rgba(74,86,54,.25)}.step.done .dot{background:var(--gold);border-color:var(--gold);color:#fff}.bar{width:min(72px,12vw);height:1px;background:var(--gold-soft)}
+.card{max-width:860px;margin:0 auto;background:rgba(253,251,246,.94);border:1px solid var(--line);border-radius:30px;padding:clamp(24px,5vw,48px);box-shadow:0 24px 70px rgba(46,54,33,.13);position:relative;overflow:hidden}.card:before{content:"";position:absolute;inset:0 0 auto;height:6px;background:linear-gradient(90deg,var(--sage),var(--gold-soft),var(--rose),var(--sage));background-size:200% auto;animation:shine 5s linear infinite}
+.stage{display:none}.stage.show{display:block;animation:pop .45s ease both}.kicker{color:var(--gold);letter-spacing:.22em;font-size:12px;font-weight:700}.stage h2{font-family:var(--tc);font-size:clamp(28px,5.5vw,44px);line-height:1.3;margin:12px 0}.lead{color:var(--muted);line-height:1.85;font-size:17px}.choices{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:28px 0}.choice{appearance:none;border:1px solid var(--line);background:#fff;border-radius:22px;padding:24px 18px;text-align:left;cursor:pointer;font-family:var(--sans);transition:.22s;min-height:132px}.choice:hover,.choice:focus-visible{transform:translateY(-4px);border-color:var(--gold);box-shadow:0 14px 34px rgba(74,86,54,.14);outline:none}.choice b{display:block;font-family:var(--tc);font-size:24px;margin-bottom:8px}.choice span{color:var(--muted);line-height:1.65}.choice .icon{font-size:30px;display:block;margin-bottom:12px;animation:floaty 3s ease-in-out infinite}.choice.wrong{animation:shake .35s ease;border-color:#c47b6a;background:#fff7f3}.choice.right{border-color:var(--olive);background:#f0f3e7}
+.three{grid-template-columns:repeat(3,1fr)}.three .choice{text-align:center}.big-num{font-family:var(--serif);font-size:52px;color:var(--olive);line-height:1}
+.reward{display:none;margin:22px 0;padding:22px;border:1px dashed var(--gold);border-radius:22px;background:linear-gradient(135deg,#fffaf0,#f3f5ea);animation:pop .4s ease both}.reward.show{display:block}.reward h3{font-family:var(--tc);margin:0 0 8px;font-size:24px}.reward p{margin:0;color:var(--muted);line-height:1.8}.code{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:16px}.code strong{font-size:clamp(24px,6vw,36px);letter-spacing:.12em;color:var(--olive-deep);background:#fff;border:1px solid var(--gold-soft);padding:10px 16px;border-radius:14px}.copy,.next,.buy{border:0;border-radius:999px;padding:14px 24px;font-family:var(--sans);font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;transition:.2s}.copy{background:var(--gold);color:#fff}.next{background:var(--olive);color:#fff;margin-top:8px}.next:hover,.copy:hover,.buy:hover{transform:translateY(-2px)}.next:disabled{opacity:.45;cursor:not-allowed;transform:none}.hint{min-height:28px;color:#a35d4d;font-weight:500}
+.scents{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:26px 0}.scent{border:1px solid var(--line);background:#fff;border-radius:20px;padding:10px;cursor:pointer;text-align:left;font-family:var(--sans);transition:.2s}.scent img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;display:block}.scent b{display:block;font-family:var(--tc);font-size:18px;margin:10px 4px 2px}.scent span{display:block;color:var(--muted);font-size:13px;line-height:1.5;margin:0 4px 6px}.scent:hover{transform:translateY(-4px)}.scent.selected{border:2px solid var(--gold);box-shadow:0 14px 34px rgba(176,141,79,.22);transform:translateY(-4px)}
+.result{display:grid;grid-template-columns:300px 1fr;gap:30px;align-items:center}.result img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:24px;box-shadow:0 18px 45px rgba(46,54,33,.18)}.result h2{margin-top:6px}.price{font-family:var(--serif);font-size:38px;color:var(--olive)}.price small{font-family:var(--sans);font-size:14px;color:var(--muted)}.buy-row{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}.buy.shopee{background:#ee4d2d;color:#fff}.buy.momo{background:#d6006d;color:#fff}.grand{border:1px dashed var(--gold);background:#fffaf0;border-radius:18px;padding:16px 18px;line-height:1.75}.grand b{color:var(--olive-deep)}.replay{background:transparent;border:1px solid var(--line);color:var(--olive);margin-top:18px}.small{font-size:13px;color:var(--muted);line-height:1.7}.confetti{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}.piece{position:absolute;top:-20px;width:9px;height:15px;border-radius:3px;animation:fall 2.6s ease-in forwards}@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.15}}
+footer{position:relative;z-index:1;text-align:center;color:var(--muted);padding:0 20px 42px;line-height:1.8}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:700px){header{padding:16px}.logo{font-size:30px}.demo{font-size:11px}.hero{padding-top:12px}.step span{display:none}.bar{width:34px}.choices,.three{grid-template-columns:1fr}.choice{min-height:0}.scents{grid-template-columns:1fr 1fr}.result{grid-template-columns:1fr}.result img{max-height:380px}.buy{flex:1}.next{width:100%}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="bubbles" id="bubbles" aria-hidden="true"></div>
+<header><a class="logo" href="../">Yasée</a><span class="demo">香氛闖關 · 示範</span></header>
+<main>
+<section class="hero">
+<p class="eyebrow">JUST A SHOWER? NOT ANYMORE.</p>
+<h1>洗澡前，先闖三關<br><em>帶一瓶香氛回家</em></h1>
+<p>不用註冊、不用想太久。回答三個小問題，解鎖彩蛋，看看最後哪一瓶最適合你。</p>
+<div class="progress" aria-label="闖關進度">
+<div class="step active" data-step="1"><i class="dot">1</i><span>暖身彩蛋</span></div><i class="bar"></i>
+<div class="step" data-step="2"><i class="dot">2</i><span>72% 之謎</span></div><i class="bar"></i>
+<div class="step" data-step="3"><i class="dot">3</i><span>選香通關</span></div>
+</div>
+</section>
+
+<section class="card" aria-live="polite">
+<!-- 第一關 -->
+<div class="stage show" id="stage1">
+<p class="kicker">第一關 · 暖身彩蛋</p>
+<h2>洗澡時，你先洗哪裡？</h2>
+<p class="lead">這一題沒有標準答案。選你平常的習慣，看看你的沐浴性格。</p>
+<div class="choices">
+<button class="choice" type="button" data-first="hair"><span class="icon" aria-hidden="true">🫧</span><b>先洗頭</b><span>從頭開始，一天才算重新開機。</span></button>
+<button class="choice" type="button" data-first="body"><span class="icon" aria-hidden="true">🌿</span><b>先洗身體</b><span>先讓香氣包住自己，再慢慢來。</span></button>
+</div>
+<div class="reward" id="reward1"><h3 id="reward1Title">彩蛋解鎖</h3><p id="reward1Text"></p></div>
+<button class="next" id="next1" type="button" disabled>前往第二關 →</button>
+</div>
+
+<!-- 第二關 -->
+<div class="stage" id="stage2">
+<p class="kicker">第二關 · 72% 之謎</p>
+<h2>Yasée 的 72%，到底是什麼？</h2>
+<p class="lead">很多人第一眼都會猜錯。選一個你覺得最合理的答案。</p>
+<div class="choices three">
+<button class="choice" type="button" data-answer="10"><span class="big-num">10%</span><span>整瓶有 10% 橄欖油</span></button>
+<button class="choice" type="button" data-answer="72"><span class="big-num">72%</span><span>油脂配方中的橄欖油比例</span></button>
+<button class="choice" type="button" data-answer="100"><span class="big-num">100%</span><span>整瓶都是橄欖油</span></button>
+</div>
+<p class="hint" id="hint2"></p>
+<div class="reward" id="reward2">
+<h3>答對了，第二關獎勵解鎖</h3>
+<p>72% 指的是油脂配方中的橄欖油比例，不是整瓶液態皂有 72% 橄欖油。蝦皮結帳輸入折扣碼，滿 NT$280 折 NT$30。</p>
+<div class="code"><strong>LALA12076</strong><button class="copy" id="copyCode" type="button">複製折扣碼</button></div>
+<p class="small" id="copyMsg"></p>
+</div>
+<button class="next" id="next2" type="button" disabled>前往第三關 →</button>
+</div>
+
+<!-- 第三關 -->
+<div class="stage" id="stage3">
+<p class="kicker">第三關 · 選香通關</p>
+<h2>今天的你，想把哪種香帶回家？</h2>
+<p class="lead">不用分析成分，選第一眼最有感覺的那一瓶。選好後按通關，我們把購買按鈕準備好。</p>
+<div class="scents" id="scents"></div>
+<button class="next" id="finish" type="button" disabled>就是這一瓶，通關！</button>
+</div>
+
+<!-- 通關 -->
+<div class="stage" id="stageResult">
+<div class="result">
+<img id="resultImg" src="../img/darjeeling-tea.jpg" alt="Yasée 推薦香氛馬賽液態皂 500ml">
+<div>
+<p class="kicker">恭喜通關 · 你的香氛選擇</p>
+<h2 id="resultTitle">大吉嶺茶</h2>
+<p class="lead" id="resultDesc"></p>
+<div class="price">NT$ 580 <small>馬賽液態皂 500ml</small></div>
+<div class="buy-row">
+<a class="buy shopee" id="buyShopee" href="#" target="_blank" rel="noopener">蝦皮購買</a>
+<a class="buy momo" id="buyMomo" href="#" target="_blank" rel="noopener">momo 購買</a>
+</div>
+<div class="grand"><b>通關抽 NT$200 折抵</b><br>聖誕節活動，登記到 2026/12/25 止，過期就沒了。限量 20 張，抽完為止。不是人人都有，要抽獎！加 Yasée 官方 LINE，把這一頁的通關截圖傳過去，就能登記抽獎。登記時請一併留下你的蝦皮帳號，確認是本人。同一個人只能登記一次，重複玩不算。中獎名單與折抵方式以官方 LINE 通知為準。<div class="buy-row" style="margin:14px 0 4px"><a class="buy" style="background:#06c755;color:#fff" href="https://line.me/R/ti/p/@120nutri" target="_blank" rel="noopener">加官方 LINE @120nutri 登記抽獎</a></div></div>
+<p class="small">第二關折扣碼 LALA12076：蝦皮滿 NT$280 折 NT$30。價格與活動以蝦皮、momo 商品頁為準。</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer>Yasée 法式香氛生活 × 家庭舒適體驗<br><span class="small">闖關頁為示範版，獎勵條件以正式公布為準。</span></footer>
+<div class="confetti" id="confetti" aria-hidden="true"></div>
+<script>
+(function(){
+"use strict";
+var UTM="?utm_source=yasee-brand&utm_medium=website&utm_campaign=yasee-game-demo&utm_content=";
+var SCENTS=[
+ {zh:"大吉嶺茶",en:"Darjeeling Tea",img:"../img/darjeeling-tea.jpg",mood:"清澈 · 明亮 · 晨光",desc:"像清晨第一杯茶，清澈明亮。適合想把一天的開始，交給浴室裡幾分鐘的你。",url:"https://shopee.tw/product/1629169711/45710111216",slug:"darjeeling-tea",momo:"https://www.momoshop.com.tw/TP/TP0009912/goodsDetail/TP00099120000007"},
+ {zh:"夏日玫瑰",en:"Summer Rose",img:"../img/summer-rose.jpg",mood:"柔美 · 浪漫 · 花園",desc:"夏日花園裡的玫瑰，甜而不膩。洗完澡留一點花香，心情也跟著柔軟。",url:"https://shopee.tw/product/1629169711/41230624288",slug:"summer-rose",momo:"https://www.momoshop.com.tw/TP/TP0009912/goodsDetail/TP00099120000019"},
+ {zh:"羅馬假期",en:"Roma Holiday",img:"../img/roma-holiday.jpg",mood:"清爽 · 自在 · 旅行",desc:"像在羅馬街道散步，清爽自在，是假期才有的鬆弛。",url:"https://shopee.tw/product/1629169711/51310091372",slug:"roma-holiday",momo:"https://www.momoshop.com.tw/TP/TP0009912/goodsDetail/TP00099120000009"},
+ {zh:"經典原萃",en:"Classic",img:"../img/classic.jpg",mood:"純粹 · 安靜 · 無香",desc:"什麼都不加，只留下液態皂本身的乾淨，適合喜歡純粹、或與家人共用一瓶的人。",url:"https://shopee.tw/product/1629169711/55460082568",slug:"classic",momo:"https://www.momoshop.com.tw/TP/TP0009912/goodsDetail/TP00099120000008"},
+ {zh:"紫羅蘭",en:"Violet",img:"../img/violet.jpg",mood:"優雅 · 細緻 · 黃昏",desc:"細緻花香在水氣裡展開，像黃昏時分的一件絲質襯衫。",url:"https://shopee.tw/product/1629169711/45960107482",slug:"violet",momo:"https://www.momoshop.com.tw/TP/TP0009912/goodsDetail/TP00099120000004"},
+ {zh:"琥珀煙燻",en:"Amber Smoke",img:"../img/amber-smoke.jpg",mood:"深邃 · 溫暖 · 夜晚",desc:"琥珀的溫暖帶一點煙燻感，是夜晚的香，讓身體先安靜下來。",url:"https://shopee.tw/product/1629169711/50410087271",slug:"amber-smoke",momo:"https://www.momoshop.com.tw/TP/TP0009912/goodsDetail/TP00099120000005"},
+ {zh:"檀香",en:"Sandalwood",img:"../img/sandalwood.jpg",mood:"沉穩 · 木質 · 禪意",desc:"檀香的木質沉穩不喧嘩，適合睡前的一場澡，把思緒慢慢放下。",url:"https://shopee.tw/product/1629169711/43130705970",slug:"sandalwood",momo:"https://www.momoshop.com.tw/TP/TP0009912/goodsDetail/TP00099120000006"}
+];
+var selected=null;
+function $(id){return document.getElementById(id)}
+function show(id,step){
+ ["stage1","stage2","stage3","stageResult"].forEach(function(x){$(x).classList.toggle("show",x===id)});
+ document.querySelectorAll(".step").forEach(function(el){
+   var n=Number(el.getAttribute("data-step"));
+   el.classList.toggle("active",n===step);
+   el.classList.toggle("done",n<step || id==="stageResult");
+ });
+ document.querySelector(".card").scrollIntoView({behavior:"smooth",block:"start"});
+}
+function confetti(){
+ var box=$("confetti");box.innerHTML="";
+ var colors=["#4a5636","#b08d4f","#d8c49a","#c98a7d","#a8b394"];
+ for(var i=0;i<70;i++){var p=document.createElement("i");p.className="piece";p.style.left=Math.random()*100+"%";p.style.background=colors[i%colors.length];p.style.animationDelay=(Math.random()*.7)+"s";p.style.transform="rotate("+(Math.random()*180)+"deg)";box.appendChild(p)}
+ setTimeout(function(){box.innerHTML=""},3800);
+}
+// 背景泡泡
+var bubbles=$("bubbles");
+for(var i=0;i<22;i++){var b=document.createElement("i");b.className="bubble";var size=18+Math.random()*72;b.style.width=size+"px";b.style.height=size+"px";b.style.left=Math.random()*100+"%";b.style.animationDuration=(11+Math.random()*14)+"s";b.style.animationDelay=(-Math.random()*16)+"s";bubbles.appendChild(b)}
+// 第一關：兩邊都對
+document.querySelectorAll("[data-first]").forEach(function(btn){
+ btn.addEventListener("click",function(){
+  document.querySelectorAll("[data-first]").forEach(function(x){x.classList.remove("right")});
+  btn.classList.add("right");
+  if(btn.getAttribute("data-first")==="hair"){
+    $("reward1Title").textContent="先洗頭派，彩蛋解鎖";
+    $("reward1Text").textContent="你是「重新開機派」：香味小知識送你——清爽茶香與柑橘感的香氣，最容易讓人覺得精神一亮；下一關看看你猜不猜得到 72% 的真相。";
+  }else{
+    $("reward1Title").textContent="先洗身體派，彩蛋解鎖";
+    $("reward1Text").textContent="你是「香氣包覆派」：香味小知識送你——木質與琥珀感的香氣，洗澡時最容易營造安靜、放鬆的夜晚感；下一關看看你猜不猜得到 72% 的真相。";
+  }
+  $("reward1").classList.add("show");$("next1").disabled=false;confetti();
+ });
+});
+$("next1").addEventListener("click",function(){show("stage2",2)});
+// 第二關：自動判斷
+document.querySelectorAll("[data-answer]").forEach(function(btn){
+ btn.addEventListener("click",function(){
+  if(btn.getAttribute("data-answer")==="72"){
+    btn.classList.add("right");$("hint2").textContent="";$("reward2").classList.add("show");$("next2").disabled=false;confetti();
+  }else{
+    btn.classList.remove("wrong");void btn.offsetWidth;btn.classList.add("wrong");
+    $("hint2").textContent="差一點！想想看：72% 說的會不會是配方裡的比例，而不是整瓶？再選一次。";
+  }
+ });
+});
+$("copyCode").addEventListener("click",function(){
+ var done=function(){$("copyMsg").textContent="已複製 LALA12076，去蝦皮結帳時貼上就可以。";};
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText("LALA12076").then(done).catch(function(){$("copyMsg").textContent="請手動複製：LALA12076";});}
+ else{$("copyMsg").textContent="請手動複製：LALA12076";}
+});
+$("next2").addEventListener("click",function(){show("stage3",3)});
+// 第三關：選香
+var scentBox=$("scents");
+SCENTS.forEach(function(s,index){
+ var btn=document.createElement("button");btn.type="button";btn.className="scent";btn.setAttribute("aria-pressed","false");
+ btn.innerHTML='<img src="'+s.img+'" alt="Yasée '+s.zh+'馬賽液態皂 500ml" loading="lazy"><b>'+s.zh+'</b><span>'+s.mood+'</span>';
+ btn.addEventListener("click",function(){
+   selected=s;
+   document.querySelectorAll(".scent").forEach(function(x){x.classList.remove("selected");x.setAttribute("aria-pressed","false")});
+   btn.classList.add("selected");btn.setAttribute("aria-pressed","true");$("finish").disabled=false;
+   $("finish").textContent="就是「"+s.zh+"」，通關！";
+ });
+ scentBox.appendChild(btn);
+});
+$("finish").addEventListener("click",function(){
+ if(!selected)return;
+ $("resultImg").src=selected.img;
+ $("resultImg").alt="Yasée "+selected.zh+"馬賽液態皂 500ml";
+ $("resultTitle").textContent="帶「"+selected.zh+"」回家";
+ $("resultDesc").textContent=selected.desc+" 這是你的通關推薦，點下面任一按鈕，就能到正確商品頁。";
+ $("buyShopee").href=selected.url+UTM+"game-"+selected.slug;
+ $("buyMomo").href=selected.momo+UTM+"game-"+selected.slug;
+ show("stageResult",3);confetti();
+});
+})();
+</script>
+</body>
+</html>

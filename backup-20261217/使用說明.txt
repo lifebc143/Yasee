@@ -1,0 +1,12 @@
+Yasée 網站交接包 v8（2026-12-17）
+
+重要：不要直接在壓縮檔裡面點開網頁，圖片會看不到。
+請先把整個 zip 解壓縮到一個資料夾，再打開裡面的檔案。
+
+資料夾內容：
+- index.html：Pavel 導購首頁
+- brand/index.html：Yasée 品牌官網
+- brand/shop/index.html：線上購物頁
+- brand/img/：官網圖片（不能刪，網頁靠它顯示圖片）
+
+上傳 Cloudflare Pages 時，整個資料夾一起上傳，不要只上傳單一 html 檔。
